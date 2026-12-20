@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="over-engineer-org"
+          fetch="https://github.com/over-engineer-org/" />
+
+  <!-- Remove default kernel/common -->
+  <remove-project name="kernel/common" />
+
+  <!-- Kernel Source -->
+  <project path="common"
+           name="android_kernel_nothing_mt6886"
+           remote="over-engineer-org"
+           revision="stable"
+           clone-depth="1" >
+    <linkfile src="." dest=".source_date_epoch_dir" />
+  </project>
+
+  <project name="android_kernel_modules_nothing_mt6886"
+           path="vendor/mediatek/kernel_modules"
+           remote="over-engineer-org"
+           revision="lineage-23.2" />
+
+</manifest>
